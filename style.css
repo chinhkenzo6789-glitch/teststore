@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #1e1e1e;
+  color: #fff;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #2a2a2a;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 100px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* MENU */
+.menu button {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  margin-left: 10px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu button:hover,
+.menu button.active {
+  color: #fff;
+  box-shadow: 0 0 10px #00f0ff;
+}
+
+/* TAB */
+.tab {
+  display: none;
+  padding: 30px;
+}
+
+.tab.active {
+  display: block;
+}
+
+/* HOME GRID */
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: #2a2a2a;
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #00f0ff33;
+}
+
+/* NEON VIỀN */
+.card:hover {
+  box-shadow:
+    0 0 10px #00f0ff,
+    0 0 20px #00f0ff,
+    0 0 40px #00f0ff;
+}
+
+/* KHÔNG CHE ẢNH */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* TEXT */
+.big-text {
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.small-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* PRODUCT */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  background: #2a2a2a;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product:hover {
+  box-shadow:
+    0 0 10px #ff3c3c,
+    0 0 20px #ff3c3c;
+}
+
+.product img {
+  width: 100%;
+}
+
+.product-info {
+  padding: 10px;
+}
+
+.product-info h4 {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+}

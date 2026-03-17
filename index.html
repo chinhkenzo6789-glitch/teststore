@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>CINO Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo-box">
+    <img src="assets/logo.png" class="logo">
+    <span class="logo-text">CINO Designer</span>
+  </div>
+
+  <nav class="menu">
+    <button data-tab="home" class="active">Trang chủ</button>
+    <button data-tab="tainguyen">Tài nguyên</button>
+    <button data-tab="phanmem">Phần mềm</button>
+    <button data-tab="jsx">JSX Photoshop</button>
+    <button data-tab="panel">Panel</button>
+    <button data-tab="video">Project video</button>
+    <button data-tab="contact">Liên hệ</button>
+  </nav>
+</header>
+
+<!-- CONTENT -->
+<main id="content">
+
+  <!-- HOME -->
+  <section id="home" class="tab active">
+    <div class="grid">
+
+      <div class="card big-text">
+        Kho tài nguyên Photoshop cao cấp
+      </div>
+
+      <div class="card thumb">
+        <img src="assets/thumb1.jpg">
+      </div>
+
+      <div class="card thumb">
+        <img src="assets/thumb2.jpg">
+      </div>
+
+      <div class="card small-text">
+        Preset – Action – LUT – PSD
+      </div>
+
+      <div class="card small-text">
+        Tối ưu workflow studio
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TÀI NGUYÊN -->
+  <section id="tainguyen" class="tab">
+    <div id="product-list" class="product-grid"></div>
+  </section>
+
+  <!-- KHÁC -->
+  <section id="phanmem" class="tab"><div class="empty">Đang cập nhật</div></section>
+  <section id="jsx" class="tab"><div class="empty">Đang cập nhật</div></section>
+  <section id="panel" class="tab"><div class="empty">Đang cập nhật</div></section>
+  <section id="video" class="tab"><div class="empty">Đang cập nhật</div></section>
+  <section id="contact" class="tab"><div class="empty">Liên hệ hỗ trợ <br>Zalo: Nguyễn Đức Chính <br> phone number: 0969.456.914</div></section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
